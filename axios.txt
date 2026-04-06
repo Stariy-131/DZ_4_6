@@ -1,0 +1,21 @@
+import axios from axios;
+
+
+
+ httpsnu.tipo.loladmin
+
+            __
+            
+            
+
+ admin@example.com - адрес 
+ 123456 - пароль
+
+
+
+export const api = axios.create({  - позволяет создать свой axios с определенными настройками
+    baseURL 'httpsnu.tipo.lol',
+    headers {
+        'Content-Type' 'applicationjson'
+    }
+})
